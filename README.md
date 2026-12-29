@@ -1,15 +1,14 @@
-## Abrir a página
-
-- **Aula 02:** https://chovert89.github.io/aulas-ifi0068/
-- **Monitor de árvores:** https://chovert89.github.io/monitor-arvores-rmg-pagina/
-- **Assistente CEMPA-Cerrado:** https://chovert89.github.io/assistente-cempa-cerrado-pagina/
-
 # Aulas IFI0068 — Física e Meio Ambiente
 
-Piloto interativo da Aula 02 para projetar em sala.
+## Abrir a página
 
-## Abrir no notebook
+Página publicada: https://chovert89.github.io/aulas-ifi0068/
 
-Abra a página publicada do GitHub Pages deste repositório e clique em **⛶ Apresentar**. Passe os passos com as setas do teclado ou espaço.
+- Seletor de aulas (01, 02 e 03) na página inicial.
+- Aula 01: https://chovert89.github.io/aulas-ifi0068/aula-01/
+- Aula 02: https://chovert89.github.io/aulas-ifi0068/aula-02/
+- Aula 03: https://chovert89.github.io/aulas-ifi0068/aula-03/
+- Versões para alunos (sem notas do professor): .../alunos/aula-01/ , .../alunos/aula-02/ , .../alunos/aula-03/
 
-O painel é um único `index.html`, sem bibliotecas externas.
+As notas do professor só abrem com a chave no link (#prof=...), guardada pelo professor.
+Cada aula é um único index.html autocontido, sem bibliotecas externas; funciona no celular e projetando (⛶ Apresentar, setas/espaço).
